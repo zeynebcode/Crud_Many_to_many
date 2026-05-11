@@ -1,0 +1,13 @@
+﻿
+@model AddCategoryVM
+<form asp-controller="Category" asp-action="Add" method="post">
+    
+        <legend>Category Add</legend>
+        <div class="mb-3">
+            <label for="Name" class="form-label">Name</label>
+            <input asp-for="@Model.Name"  type="text" id="Name" class="form-control" placeholder="Name input">
+        </div>
+    
+        <button type="submit" class="btn btn-primary">Submit</button>
+   
+</form>

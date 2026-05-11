@@ -1,0 +1,12 @@
+﻿@model UpdateCategoryVM
+<form asp-controller="Category" asp-action="Update"   method="post">
+    
+    <legend>Update Category</legend>
+    <div class="mb-3">
+        <label for="Name" class="form-label">Name</label>
+        <input asp-for="@Model.Name" type="text" id="Name" class="form-control" placeholder="Name input">
+    </div>
+    
+    <button type="submit" class="btn btn-primary">Submit</button>
+   
+</form>
